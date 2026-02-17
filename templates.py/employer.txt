@@ -1,0 +1,26 @@
+Subject: Notification of Passing – {{name}}
+
+Dear Sir/Madam,
+
+I regret to inform you of the passing of {{name}}, who was employed with your organization.
+
+Employee Details:
+Full Name: {{name}}
+Date of Birth: {{dob}}
+Date of Death: {{dod}}
+Address: {{address}}, {{city}}, {{state}}
+
+On behalf of the family, I kindly request your assistance with:
+• Final salary or dues processing
+• Life insurance or employee benefits (if applicable)
+• Retirement or pension benefits
+• Required documentation for estate settlement
+
+Please inform us of any necessary procedures or documentation required from our side to complete these formalities.
+
+Thank you for your understanding and support during this difficult time.
+
+Sincerely,  
+Authorized Family Representative  
+Contact Email: __________________  
+Contact Phone: __________________

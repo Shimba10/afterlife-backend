@@ -1,0 +1,27 @@
+Subject: Insurance Claim Notification – {{name}}
+
+Dear Claims Department,
+
+This letter is to formally notify you of the passing of {{name}}, who held an insurance policy with your organization.
+
+Policyholder Details:
+Full Name: {{name}}
+Date of Birth: {{dob}}
+Date of Death: {{dod}}
+Address: {{address}}, {{city}}, {{state}}
+
+We request guidance on initiating the claim process and any required documentation to proceed with settlement of the policy benefits.
+
+Please provide:
+• Claim procedure details
+• Required forms and documents
+• Expected processing timelines
+
+Certified copies of the death certificate and identification documents can be provided upon request.
+
+We appreciate your prompt assistance and cooperation.
+
+Sincerely,  
+Authorized Family Representative  
+Contact Email: __________________  
+Contact Phone: __________________

@@ -1,0 +1,26 @@
+Subject: Notification of Death – {{name}}
+
+To Whom It May Concern,
+
+This letter serves as formal notification of the passing of {{name}}.
+
+Deceased Information:
+Full Name: {{name}}
+Date of Birth: {{dob}}
+Date of Death: {{dod}}
+Last Known Address: {{address}}, {{city}}, {{state}}
+
+I kindly request that you:
+• Close any credit card or loan accounts associated with the deceased
+• Update your records to reflect the deceased status
+• Prevent any further charges or identity misuse
+• Provide guidance on any outstanding balances or next steps
+
+Supporting documentation, including the certified death certificate and proof of authority, can be provided upon request.
+
+Thank you for your prompt attention to this matter.
+
+Sincerely,  
+Authorized Family Representative  
+Contact Email: __________________  
+Contact Phone: __________________

@@ -1,0 +1,24 @@
+Subject: Official Notification of Death – {{name}}
+
+To: Social Security Administration
+
+Dear Sir/Madam,
+
+This letter is to formally notify the Social Security Administration of the passing of {{name}}.
+
+Deceased Information:
+Full Name: {{name}}
+Date of Birth: {{dob}}
+Date of Death: {{dod}}
+Last Known Address: {{address}}, {{city}}, {{state}}
+
+I respectfully request that your records be updated to reflect the deceased status and that any applicable benefits or payments be reviewed and adjusted accordingly.
+
+Please inform us of any additional documentation required to complete this process.
+
+Thank you for your attention and assistance.
+
+Sincerely,  
+Authorized Family Representative  
+Contact Email: __________________  
+Contact Phone: __________________

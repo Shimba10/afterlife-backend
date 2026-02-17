@@ -1,0 +1,25 @@
+Subject: Request for Account Closure Due to Death – {{name}}
+
+To Whom It May Concern,
+
+I am writing to inform you of the passing of {{name}}, who held utility service accounts with your organization.
+
+Deceased Details:
+Full Name: {{name}}
+Date of Birth: {{dob}}
+Date of Death: {{dod}}
+Service Address: {{address}}, {{city}}, {{state}}
+
+Kindly assist with:
+• Closing or transferring all utility accounts under the deceased’s name
+• Providing final billing statements if applicable
+• Confirming termination of recurring charges
+
+Please advise if any documentation is required from our side to process this request.
+
+Thank you for your cooperation and understanding.
+
+Sincerely,  
+Authorized Family Representative  
+Contact Email: __________________  
+Contact Phone: __________________

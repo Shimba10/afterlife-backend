@@ -1,0 +1,92 @@
+# -----------------------------
+# Python cache
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# -----------------------------
+# Environment variables
+# -----------------------------
+.env
+.env.*
+*.env
+
+# -----------------------------
+# IDE / Editor
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+logs/
+
+# -----------------------------
+# Uploads (very important)
+# death certificates & user docs
+# -----------------------------
+uploads/
+media/
+storage/
+
+# -----------------------------
+# Database
+# -----------------------------
+*.db
+*.sqlite3
+*.sqlite
+
+# -----------------------------
+# Python build
+# -----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -----------------------------
+# Testing / coverage
+# -----------------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# -----------------------------
+# Secrets & keys (CRITICAL)
+# -----------------------------
+secrets/
+*.pem
+*.key
+*.crt
+service_account.json
+
+# -----------------------------
+# Node modules (if any frontend inside backend)
+# -----------------------------
+node_modules/
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.zip
+*.tar.gz

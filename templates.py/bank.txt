@@ -1,0 +1,16 @@
+Subject: Notification of Death – {{name}}
+
+To whom it may concern,
+
+This letter serves as formal notification of the passing of {{name}}.
+
+Details:
+Full Name: {{name}}
+Date of Birth: {{dob}}
+Date of Death: {{dod}}
+Address: {{address}}, {{city}}, {{state}}
+
+Kindly advise on closing accounts and transferring funds.
+
+Sincerely,
+Family Representative
